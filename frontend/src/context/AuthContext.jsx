@@ -3,7 +3,7 @@ import { mockDatabase } from '../utils/mockData';
 import axios from 'axios';
 
 const AUTH_KEY = 'scfmp_user_auth';
-const API_BASE_URL = 'http://localhost:5000'; // Define API URL here
+const API_BASE_URL = 'https://smarttechnova-backend.onrender.com'; // Define API URL here
 
 const AuthContext = createContext();
 

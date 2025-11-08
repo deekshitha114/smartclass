@@ -12,7 +12,7 @@ const StudentTimetable = ({ handleAttendanceClick }) => {
     const [error, setError] = useState(null);
 
     // Hardcoded API Base URL
-    const API_BASE_URL = 'http://localhost:5000';
+    const API_BASE_URL = 'https://smarttechnova-backend.onrender.com ';
 
     useEffect(() => {
         const fetchTimetable = async () => {

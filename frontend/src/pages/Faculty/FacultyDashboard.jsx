@@ -7,7 +7,7 @@ import FacultySyllabus from './FacultySyllabus';
 import FacultyReports from './FacultyReports';
 import '../../styles/App.css';
 
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://smarttechnova-backend.onrender.com ';
 
 // Faculty Sidebar Navigation links
 const facultyNav = [
